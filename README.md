@@ -4,4 +4,4 @@
 
 ![](https://skillicons.dev/icons?i=html,css,md,py)
 
-![](https://skillicons.dev/icons?i=nix,vscodium,figma)
+![](https://skillicons.dev/icons?i=nix,arch,vscodium,figma)
